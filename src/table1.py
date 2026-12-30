@@ -11,7 +11,7 @@ for title, col, order in [('World Bank region', 'wb_region', sorted(P.wb_region.
     for v in order:
         s = P.loc[P[col] == v, y]
         rows.append({'Characteristic': '   ' + str(v), 'Country-years': str(len(s)), 'With report next year': str(int(s.sum())), '%': f'{100 * s.mean():.1f}'})
-json.dump(rows, open(f'{out}/table1a.json', 'w'), indent=1, ensure_ascii=False)
+json.dump(rows, open(f'{out}/table1a.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 def iqr(s, sc=1, fmt='{:,.1f}'):
     q = (s.dropna() * sc).quantile([.5, .25, .75]).tolist()
     f = lambda v: fmt.format(v).replace('-', '-')
@@ -26,4 +26,4 @@ for lab, s in spec:
     for k, g in [('No report next year', P[P[y] == 0]), ('Report next year', P[P[y] == 1])]:
         r[k] = f'{100 * g.any_t.mean():.1f}%' if s is None else iqr(g[s[0]], s[1], s[2])
     rows.append(r)
-json.dump(rows, open(f'{out}/table1b.json', 'w'), indent=1, ensure_ascii=False); print('ok')
+json.dump(rows, open(f'{out}/table1b.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False); print('ok')

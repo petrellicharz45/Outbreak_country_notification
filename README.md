@@ -23,7 +23,7 @@ pip install -r requirements.txt
 bash run_all.sh raw
 ```
 
-On Windows without bash, run the commands in `run_all.sh` one by one (set the environment variables `HIST_SRC` and `YCOL` as shown).
+On Windows without bash, run the commands in `run_all.sh` one by one (set the environment variables `HIST_SRC` and `YCOL` as shown; `explain.py` must also be run with `YCOL=y_next_specific`).
 
 All random seeds are fixed (seed 2026), so the results should match the paper. Small differences can occur with other package versions.
 

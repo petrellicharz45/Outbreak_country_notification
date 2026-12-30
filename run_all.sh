@@ -8,7 +8,7 @@ mkdir -p out_primary out_all figs
 # Primary outcome: country-specific reports
 HIST_SRC=n_out_specific python src/prep.py "$RAW" out_primary
 YCOL=y_next_specific    python src/models.py out_primary   # temporal, rolling-origin, leave-one-region-out, sensitivity
-python src/explain.py out_primary                           # SHAP and stability
+YCOL=y_next_specific    python src/explain.py out_primary  # SHAP and stability (primary outcome)
 # Secondary outcome: all reports
 HIST_SRC=n_out          python src/prep.py "$RAW" out_all
 YCOL=y_next             python src/models.py out_all

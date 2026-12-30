@@ -3,6 +3,7 @@ Usage: python explain.py <outdir>
 """
 import sys, os, json, warnings
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+os.environ.setdefault('YCOL', 'y_next_specific')   # SHAP is for the primary outcome; must be set before importing models
 import numpy as np, pandas as pd, shap
 import models as M
 warnings.filterwarnings('ignore')

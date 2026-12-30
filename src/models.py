@@ -118,7 +118,7 @@ if __name__ == '__main__':
         print('LORO', reg, flush=True)
     pd.DataFrame(lro).to_csv(f'{out}/leave_region_out.csv', index=False)
 
-    # ---------- 4. sensitivity: outcome excluding pandemic events; structural predictors only ----------
+    # ---------- 4. sensitivity: 5-country threshold for multi-country reports; structural predictors only ----------
     sens = {}
     for label, ycol, feats_override in [('Multi-country threshold of 5 countries', 'y_next_specific5', None),
                                         ('No outbreak-history predictors', 'y_next', WDI + WGI)]:

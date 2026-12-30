@@ -11,12 +11,12 @@ hist = [('any_t','Country-specific report in year t (0/1)'),('n_t','Number of co
  ('any_past3','Years with a report in years t-2 to t (0-3)'),('any_past10','Years with a report in years t-9 to t (0-10)'),
  ('years_since','Years since last report (30 if none)'),('subregion_share_t','Share of other countries in the UN subregion with a report in year t'),
  ('global_count_t','Number of countries worldwide with a report in year t')]
-wdi = [('log_gdp_pc','gdp_pc','GDP per capita, constant 2015 US$','natural log'),('log_population','population','Total population','natural log'),
- ('log_pop_density','pop_density','Population density, people per km2','natural log'),('urban_pct','urban_pct','Urban population, % of total','none'),
+wdi = [('log_gdp_pc','gdp_pc','GDP per capita, constant 2015 US$','log10'),('log_population','population','Total population','log10'),
+ ('log_pop_density','pop_density','Population density, people per km2','log10'),('urban_pct','urban_pct','Urban population, % of total','none'),
  ('health_exp_pct_gdp','health_exp_pct_gdp','Current health expenditure, % of GDP','none'),('dpt3_pct','dpt3_pct','DTP3 immunisation, % of children 12-23 months','none'),
  ('measles_vacc_pct','measles_vacc_pct','Measles immunisation, % of children 12-23 months','none'),('water_basic_pct','water_basic_pct','At least basic drinking water services, % of population','none'),
  ('sanitation_basic_pct','sanitation_basic_pct','At least basic sanitation services, % of population','none'),('u5_mortality','u5_mortality','Under-5 mortality per 1,000 live births','none'),
- ('log_tourist_arrivals','tourist_arrivals','International tourism arrivals','natural log'),('log_air_passengers','air_passengers','Air transport passengers carried','natural log'),
+ ('log_tourist_arrivals','tourist_arrivals','International tourism arrivals','log10'),('log_air_passengers','air_passengers','Air transport passengers carried','log10'),
  ('forest_pct','forest_pct','Forest area, % of land area','none'),('agri_land_pct','agri_land_pct','Agricultural land, % of land area','none')]
 wgi = [('wgi_va','Voice and accountability'),('wgi_pv','Political stability and absence of violence/terrorism'),('wgi_ge','Government effectiveness'),
  ('wgi_rq','Regulatory quality'),('wgi_rl','Rule of law'),('wgi_cc','Control of corruption')]
