@@ -1,0 +1,6 @@
+raw/
+out_primary/
+out_all/
+figs/
+__pycache__/
+*.xlsx
