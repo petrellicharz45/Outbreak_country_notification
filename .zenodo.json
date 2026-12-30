@@ -1,0 +1,35 @@
+{
+  "title": "Analysis code for: Explainable machine learning to predict country-level notification of infectious disease outbreaks: a global analysis of WHO Disease Outbreak News, 1996-2025",
+  "upload_type": "software",
+  "description": "<p>Python analysis code that reproduces all results, tables, figures and Additional file 2 of the article <em>Explainable machine learning to predict country-level notification of infectious disease outbreaks: a global analysis of WHO Disease Outbreak News, 1996-2025</em> (submitted to BMC Medical Informatics and Decision Making).</p><p>The code builds a country-year panel (217 economies, outcome years 1997-2025) from the global dataset of pandemic- and epidemic-prone disease outbreaks, the World Development Indicators and the Worldwide Governance Indicators, then fits and validates a history-only benchmark, penalised logistic regression, random forest and XGBoost models (temporal, rolling-origin and leave-one-region-out validation), and explains XGBoost with SHAP. The data are not included; see README.md for sources and run instructions.</p>",
+  "creators": [
+    {
+      "name": "Kiwalabye, Charles",
+      "affiliation": "Department of Computing, Faculty of Science and Technology, Victoria University, Kampala, Uganda",
+      "orcid": "0009-0000-9478-3509"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "Disease outbreaks",
+    "Disease Outbreak News",
+    "International Health Regulations",
+    "Predictive modelling",
+    "Machine learning",
+    "Explainable artificial intelligence",
+    "SHAP",
+    "Global health security",
+    "Temporal validation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41597-022-01797-2",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

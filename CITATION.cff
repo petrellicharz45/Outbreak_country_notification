@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Analysis code for: Explainable machine learning to predict country-level notification of infectious disease outbreaks: a global analysis of WHO Disease Outbreak News, 1996-2025"
+type: software
+authors:
+  - family-names: Kiwalabye
+    given-names: Charles
+    affiliation: "Department of Computing, Faculty of Science and Technology, Victoria University, Kampala, Uganda"
+    orcid: "https://orcid.org/0009-0000-9478-3509"
+version: 1.0.0
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/petrellicharz45/Outbreak_country_notification"
+keywords:
+  - disease outbreaks
+  - Disease Outbreak News
+  - machine learning
+  - explainable artificial intelligence
+  - SHAP
+references:
+  - type: article
+    title: "A global dataset of pandemic- and epidemic-prone disease outbreaks"
+    authors:
+      - family-names: Torres Munguía
+        given-names: "J. A."
+      - family-names: Badarau
+        given-names: "F. C."
+      - family-names: Díaz Pavez
+        given-names: "L. R."
+      - family-names: Martínez-Zarzoso
+        given-names: "I."
+      - family-names: Wacker
+        given-names: "K. M."
+    journal: "Scientific Data"
+    volume: 9
+    start: 683
+    year: 2022
+    doi: "10.1038/s41597-022-01797-2"
