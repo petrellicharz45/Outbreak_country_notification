@@ -10,7 +10,7 @@ The data are not included in this repository. Put the following files in one fol
 
 | File | Source |
 |---|---|
-| `outbreaks_10102026.csv`, `isocodes.csv` | Torres Munguía JA et al. Global dataset of pandemic- and epidemic-prone disease outbreaks, updated release October 2026 ([original release: Sci Data 2022;9:683](https://doi.org/10.1038/s41597-022-01797-2)) |
+| `outbreaks_10102026.csv`, `isocodes.csv` | Torres Munguía JA et al. Global dataset of pandemic- and epidemic-prone disease outbreaks, update of 10 October 2026: https://github.com/jatorresmunguia/disease_outbreak_news (folder `Last update`; MIT licence). Original release: [Sci Data 2022;9:683](https://doi.org/10.1038/s41597-022-01797-2), [Figshare](https://doi.org/10.6084/m9.figshare.17207183) |
 | `WDICSV.csv`, `WDICountry.csv` | World Bank, World Development Indicators, bulk CSV download: https://databank.worldbank.org/source/world-development-indicators |
 | `wgi2026.xlsx` | World Bank, Worldwide Governance Indicators 2026 update (rename the downloaded file `wgidataset_with_sourcedata-2026.xlsx`): https://www.worldbank.org/en/publication/worldwide-governance-indicators |
 
